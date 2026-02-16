@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="d-flex align-items-center py-4 bg-body-tertiary">
+
+    
+    <main class="w-50 m-auto">
+        <form  class="card">
+            <h2 class="card-header">Evaluación De Nota</h1>
+            <div class="card-body">
+                <h5 class="card-title text-right">Su Estado es: <span id="estado"></span></h5>
+                <p class="card-text">Nota igual o mayor a 70 se considera <strong>Aprobado</strong></p>
+                <input class="w-100 mb-3 form-control" id="nota" placeholder="Escriba su nota aquí" value="">
+                <button type="button" class="btn btn-primary" onclick="evaluarNota()">Evaluar</button>
+            </div>
+        </form>
+        <p class="fs-6 fw-lighter text-center">Bernan Castillo Alvarado. Curso de Javascript con React. Práctica #1</p>
+    </main>
+
+
+<script src="notas.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

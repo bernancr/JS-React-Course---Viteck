@@ -1,0 +1,14 @@
+body {
+    min-height: 100vh;
+}
+
+.azul {
+    color:blue;
+}
+
+.rojo {
+    color: red;
+}
+.naranja {
+    color: orangered;
+}

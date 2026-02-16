@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="d-flex align-items-center py-4 bg-body-tertiary">
+
+    
+    <main class="d-flex m-4 w-100 m-auto flex-wrap justify-content-center">
+        <form class="card w-50 m-4">
+            <h2 class="card-header">Administre Su Lista de Compras</h1>
+            <div class="card-body">
+                <h5 class="card-title text-right">Agregue y Remueva productos a su lista</h5>
+                <input class="w-100 mb-3 form-control" id="inputProducto" placeholder="Escriba su producto aquí">
+                <button type="button" class="btn btn-primary btn-success" id="buscarButton">Buscar</button>
+                <button type="button" class="btn btn-primary btn-danger" id="agregarButton">Agregar</button>
+            </div>
+        </form>
+        <div class="card w-50 m-4">
+            <h2 class="card-header">Productos</h1>
+            <div class="card-body">
+                <p class="card-text">Usted acaba de <span id="accion">Agregar</span> este producto <span id="productoAgregado"></span></p>
+                <ul id="listaProductos" class="list-group list-group-flush border-bottom scrollarea">
+                    <li href="#" class="list-group-item list-group-item-action py-3 lh-sm">
+                        <div class="d-flex w-100 align-items-center justify-content-between">
+                            <strong class="mb-1">No hay productos agregados aún</strong> 
+                        </div>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+        <p class="fs-6 fw-lighter text-center w-100">Bernan Castillo Alvarado. Curso de Javascript con React. Práctica #1</p>
+    </main>
+
+<script src="lista.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
